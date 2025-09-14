@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+  }
+  header {
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+  }
+  .btn {
+    background: #4285f4;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .btn:disabled {
+    background: #ccc;
+  }
+  /* Empty state */
+  .empty-state {
+    margin-top: 50px;
+    color: #555;
+  }
+  .empty-state img {
+    width: 80px;
+    opacity: 0.7;
+  }
+  /* Campaign table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: left;
+    background: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+  }
+  th {
+    background: #f2f2f2;
+    font-weight: bold;
+    color: #555;
+  }
+  .status {
+    font-weight: bold;
+  }
+  .ongoing { color: orange; }
+  .completed { color: green; }
+  .failed { color: red; }
+  /* Modal */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+  }
+  .modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    width: 650px;
+    max-width: 95%;
+  }
+  .modal-header {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  .form-group {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .form-group label {
+    flex: 0.4;
+    font-size: 14px;
+    color: #333;
+    text-align: right;
+  }
+  .form-group input, 
+  .form-group select {
+    flex: 1;
+    padding: 8px;
+  }
+  .modal-footer {
+    text-align: right;
+    margin-top: 20px;
+  }
+  .modal-footer button {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .cancel-btn { background: #ccc; }
+  .save-btn { background: #4285f4; color: #fff; }
+  

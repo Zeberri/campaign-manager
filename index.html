@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Campaigns</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Manage Campaigns</header>
+<div class="container">
+  <button class="btn" id="addCampaignBtn">Add Campaign</button>
+
+  
+  <div id="emptyState" class="empty-state">
+    <img src="https://img.icons8.com/ios/452/open-book.png" alt="No campaigns">
+    <p>No campaigns found. <a href="#" id="addCampaignLink">Add Campaign</a> to begin recording and managing campaigns.</p>
+  </div>
+
+  <!-- Campaigns Table -->
+  <table id="campaignTable" style="display:none;">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Type</th>
+        <th>Start Date</th>
+        <th>End Date</th>
+        <th>State</th>
+        <th>LGA</th>
+        <th>Ward</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+
+<div class="modal" id="campaignModal">
+  <div class="modal-content">
+    <div class="modal-header">Add/Edit Campaign</div>
+    <div class="form-group">
+      <label>Name:</label>
+      <input type="text" id="campaignName">
+    </div>
+    <div class="form-group">
+      <label>Type:</label>
+      <select id="campaignType">
+        <option value="Routine Immunization">Routine Immunization</option>
+        <option value="Special Campaign">Special Campaign</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Duration:</label>
+      <input type="date" id="startDate">
+      <input type="date" id="endDate">
+    </div>
+    <div class="form-group">
+      <label>State:</label>
+      <select id="state">
+        <option>Kano</option>
+        <option>Abuja</option>
+        <option>Borno</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>LGA:</label>
+      <select id="lga">
+        <option>Municipal</option>
+        <option>Bwari</option>
+        <option>Maiduguri</option>
+        <option>Dala</option>
+        <option>Bama</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Ward:</label>
+      <select id="ward">
+        <option>Ward 1</option>
+        <option>Ward 2</option>
+        <option>Ward 3</option>
+      </select>
+    </div>
+    <div class="modal-footer">
+      <button class="cancel-btn" id="cancelBtn">Cancel</button>
+      <button class="save-btn" id="saveBtn">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
