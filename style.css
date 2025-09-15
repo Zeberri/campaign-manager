@@ -27,7 +27,7 @@ body {
   .btn:disabled {
     background: #ccc;
   }
-  /* Empty state */
+  
   .empty-state {
     margin-top: 50px;
     color: #555;
@@ -36,7 +36,7 @@ body {
     width: 80px;
     opacity: 0.7;
   }
-  /* Campaign table */
+  
   table {
     width: 100%;
     border-collapse: collapse;
@@ -62,7 +62,7 @@ body {
   .ongoing { color: orange; }
   .completed { color: green; }
   .failed { color: red; }
-  /* Modal */
+  
   .modal {
     display: none;
     position: fixed;

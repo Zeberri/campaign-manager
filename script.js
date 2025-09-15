@@ -17,7 +17,7 @@ addCampaignLink.onclick = (e) => {
 
 cancelBtn.onclick = () => campaignModal.style.display = 'none';
 
-// Save campaign
+
 saveBtn.onclick = () => {
   const name = document.getElementById('campaignName').value;
   const type = document.getElementById('campaignType').value;
@@ -29,7 +29,7 @@ saveBtn.onclick = () => {
 
   if(name && type){
     const row = document.createElement('tr');
-    // Random status just for demo
+    
     const statuses = ['Ongoing','Completed','Failed'];
     const status = statuses[Math.floor(Math.random()*statuses.length)];
     row.innerHTML = `
@@ -48,7 +48,7 @@ saveBtn.onclick = () => {
     campaignTable.style.display = 'table';
     campaignModal.style.display = 'none';
 
-    // Reset form
+    
     document.getElementById('campaignName').value = '';
     document.getElementById('startDate').value = '';
     document.getElementById('endDate').value = '';
